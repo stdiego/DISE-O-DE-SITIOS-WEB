@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio de Ingeniería en Diseño de Sitios Web. Desarrollo Frontend con React, Arquitecturas Backend con Node.js y Optimización SEO.">
+    <title>Web Engineering | Arquitecturas Digitales de Alto Impacto</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="nav-dots">
+        <div class="dot active" data-target="hero"></div>
+        <div class="dot" data-target="foundations"></div>
+        <div class="dot" data-target="architecture"></div>
+        <div class="dot" data-target="backend"></div>
+        <div class="dot" data-target="operations"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="container hero-content">
+            <span class="hero-label">Advanced Web Architecture</span>
+            <h1 class="hero-title">Ingeniería en <br>Diseño Web</h1>
+            <p style="font-size: 1.5rem; color: var(--text-muted); max-width: 650px;">
+                Modelado y despliegue de ecosistemas digitales escalables, integrando tecnologías modernas de frontend y
+                optimización de rendimiento operacional.
+            </p>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Engineering Foundations - Deep Dive -->
+        <section id="foundations" class="section">
+            <div class="container reveal">
+                <span class="hero-label">01. Arquitectura Semántica</span>
+                <h2>Ingeniería de Diseño Atómico</h2>
+                <p>El desarrollo profesional trasciende la simple maquetación. Se fundamenta en el **Atomic Design**,
+                    donde cada etiqueta HTML cumple una función estructural específica dentro de un grafo de objetos del
+                    documento (DOM) optimizado para el rendimiento y la accesibilidad.</p>
+
+                <div class="grid">
+                    <div class="card">
+                        <h3>Simulación del CSS Box Model</h3>
+                        <p>Análisis matemático del renderizado de componentes. Cada bloque visual es una entidad física
+                            definida por su volumen de colisión y espaciado:</p>
+                        <div class="tech-spec">
+                            <div
+                                style="border: 2px dashed var(--sunset); padding: 30px; background: rgba(255,140,0,0.05); text-align: center; border-radius: 15px;">
+                                <div
+                                    style="border: 3px solid var(--gold); padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+                                    <span style="font-size: 0.8rem; font-weight: 800; color: var(--sunset);">CONTENT
+                                        AREA</span>
+                                    <div style="font-size: 0.7rem; color: var(--text-muted); margin-top: 5px;">Logic
+                                        Data & Assets</div>
+                                </div>
+                                <div
+                                    style="margin-top: 10px; font-size: 0.75rem; color: var(--orange-warm); font-weight: 600;">
+                                    Padding Layer: Internal Buffer</div>
+                            </div>
+                            <span class="formula">box-sizing: border-box; /* Reconciliación Dimensional */</span>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Modelado con CSS Grid & Layouts</h3>
+                        <p>Implementación de áreas de rejilla bidimensionales extraídas del proyecto original. Permite
+                            una adaptabilidad total del viewport sin sacrificar la jerarquía visual.</p>
+                        <div class="info-block"
+                            style="background: #fdf2e9; padding: 1.5rem; border-radius: 12px; border-left: 4px solid var(--orange-warm); text-align: left;">
+                            <code
+                                style="color: var(--sunset); font-size: 0.85rem; font-family: 'Courier New', monospace;">
+                                .contenedor { <br>
+                                &nbsp;&nbsp;display: grid; <br>
+                                &nbsp;&nbsp;grid-template-areas: <br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;"A A A A" <br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;"B B B B" <br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;"C D D D"; <br>
+                                }
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modern Stack Architecture -->
+        <section id="architecture" class="section section-alt">
+            <div class="container reveal">
+                <span class="hero-label">02. Frameworks & React.js</span>
+                <h2>Ciclo de Vida y Reconciliación</h2>
+                <p>Abordaje del desarrollo frontend mediante la manipulación eficiente del Virtual DOM. El dominio
+                    técnico se centra en minimizar los refrescos del Real DOM mediante algoritmos de diferenciación
+                    (diffing).</p>
+
+                <div class="diagram-container">
+                    <h3>Diagrama de Flujo: Props → Render → V-DOM</h3>
+                    <svg viewBox="0 0 800 350" style="width: 100%; height: auto; margin-top: 2rem;">
+                        <defs>
+                            <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
+                                <polygon points="0 0, 10 3.5, 0 7" fill="#FF8C00" />
+                            </marker>
+                        </defs>
+                        <!-- Components -->
+                        <rect x="50" y="50" width="140" height="70" rx="15" fill="#2c3e50" />
+                        <text x="120" y="90" text-anchor="middle" fill="white" font-weight="600" font-size="14">State /
+                            Hooks</text>
+
+                        <rect x="50" y="160" width="140" height="70" rx="15" fill="#34495e" />
+                        <text x="120" y="200" text-anchor="middle" fill="white" font-weight="600" font-size="14">Props
+                            Stream</text>
+
+                        <!-- Central Engine -->
+                        <circle cx="400" cy="140" r="80" fill="white" stroke="#FF8C00" stroke-width="4"
+                            stroke-dasharray="5" />
+                        <text x="400" y="145" text-anchor="middle" fill="#FF8C00" font-weight="800">RECONCILER</text>
+
+                        <!-- Virtual DOM -->
+                        <rect x="610" y="105" width="140" height="70" rx="15" fill="#FF8C00" />
+                        <text x="680" y="145" text-anchor="middle" fill="white" font-weight="600" font-size="14">Virtual
+                            DOM</text>
+
+                        <!-- Connectivity -->
+                        <path d="M190 85 L320 120" stroke="#FFD700" stroke-width="2" fill="none"
+                            marker-end="url(#arrowhead)" />
+                        <path d="M190 195 L320 160" stroke="#FFD700" stroke-width="2" fill="none"
+                            marker-end="url(#arrowhead)" />
+                        <path d="M480 140 L610 140" stroke="#FF4500" stroke-width="3" fill="none"
+                            marker-end="url(#arrowhead)" />
+                    </svg>
+                </div>
+
+                <div class="tech-spec">
+                    <h4>Component Thinking & TypeScript</h4>
+                    <p>La integración de **TypeScript** garantiza la integridad de los datos a lo largo de toda la
+                        cadena de componentes, permitiendo un tipado estático que previene errores lógicos en
+                        arquitecturas SPA (Single Page Application).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Backend Engineering -->
+        <section id="backend" class="section">
+            <div class="container reveal">
+                <span class="hero-label">03. Node.js Execution Engine</span>
+                <h2>Sistemas No Bloqueantes e Interfaces REST</h2>
+                <p>Construcción de backends de alta disponibilidad delegando operaciones costosas de I/O al pool de
+                    hilos de libuv, optimizando la respuesta por unidad de memoria.</p>
+
+                <div class="grid">
+                    <div class="card">
+                        <h3>Mecánica del Event Loop</h3>
+                        <p>Aprovechamiento del motor V8 para gestionar miles de peticiones concurrentes. El enfoque se
+                            centra en la concurrencia asincrónica:</p>
+                        <ul
+                            style="font-size: 0.9rem; margin-top: 1.5rem; color: var(--sunset); font-weight: 600; list-style: none;">
+                            <li>▹ Non-blocking system calls</li>
+                            <li>▹ V8 JIT Compilation Execution</li>
+                            <li>▹ Microservicios de alto performance</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Modelado de API RESTful</h3>
+                        <p>Implementación de endpoints semánticos para la interactividad de datos capturada en las fases
+                            de implementación:</p>
+                        <div class="info-block" style="background: #2C3E50; border-radius: 12px; text-align: left;">
+                            <code style="color: #ecf0f1; font-size: 0.8rem; font-family: monospace;">
+                                app.post('/api/validate', (req, res) => { <br>
+                                &nbsp;&nbsp;const { result } = req.body; <br>
+                                &nbsp;&nbsp;res.status(200).send(score(result)); <br>
+                                });
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEO & Operational Metrics -->
+        <section id="operations" class="section section-alt">
+            <div class="container reveal">
+                <span class="hero-label">04. Excelencia Operacional</span>
+                <h2>Auditoría de Lógica y Optimización SEO</h2>
+                <p>El éxito de un ecosistema web se mide por su visibilidad algorítmica y la precisión de su lógica de
+                    negocio aplicada en el cliente.</p>
+
+                <div class="grid">
+                    <div class="card">
+                        <h3>Validación de Interaction (JS)</h3>
+                        <p>Recreación del motor de procesamiento dinámico original. Gestión de estados para
+                            retroalimentación inmediata al usuario:</p>
+                        <div class="info-block"
+                            style="background: #FFFBF0; border-left: 4px solid var(--sunset); text-align: left;">
+                            <code style="font-size: 0.85rem; color: var(--sienna);">
+                                function processAnswers() { <br>
+                                &nbsp;&nbsp;let score = answers.reduce((acc, r) => <br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;r.isCorrect ? acc + 1 : acc, 0); <br>
+                                &nbsp;&nbsp;render(score); <br>
+                                }
+                            </code>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Matriz de Optimización Digital</h3>
+                        <p>Estrategias clave de posicionamiento implementadas:</p>
+                        <div style="margin-top: 1rem;">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                <span>Mobile First Indexing</span>
+                                <span style="color: #27ae60; font-weight: bold;">100%</span>
+                            </div>
+                            <div style="width: 100%; height: 6px; background: #eee; border-radius: 3px;">
+                                <div style="width: 100%; height: 100%; background: #27ae60; border-radius: 3px;"></div>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; margin: 1.5rem 0 0.5rem 0;">
+                                <span>Core Web Vitals (LCP)</span>
+                                <span style="color: var(--sunset); font-weight: bold;">98%</span>
+                            </div>
+                            <div style="width: 100%; height: 6px; background: #eee; border-radius: 3px;">
+                                <div style="width: 98%; height: 100%; background: var(--sunset); border-radius: 3px;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Ingeniería de Sitios Web | Desarrollo Profesional</p>
+            <p style="font-size: 0.8rem; margin-top: 1rem; opacity: 0.6;">Full Stack Architecture & Digital Strategy</p>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll Reveal
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+
+                    // Update dots
+                    const dots = document.querySelectorAll('.dot');
+                    dots.forEach(dot => {
+                        dot.classList.remove('active');
+                        if (dot.dataset.target === entry.target.id) {
+                            dot.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }, { threshold: 0.2 });
+
+        document.querySelectorAll('.reveal, section').forEach(el => observer.observe(el));
+
+        // Smooth Scroll
+        document.querySelectorAll('.dot').forEach(dot => {
+            dot.addEventListener('click', () => {
+                const target = document.getElementById(dot.dataset.target);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
